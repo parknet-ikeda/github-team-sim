@@ -1,0 +1,40 @@
+name: Feature Request
+description: 新機能の追加
+labels: ["type: feature"]
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: 背景（Why）
+      description: なぜこの機能が必要か
+      placeholder: ユーザーが〇〇できないため...
+    validations:
+      required: true
+  - type: textarea
+    id: spec
+    attributes:
+      label: 仕様（What）
+      description: 具体的に何を実装するか
+      placeholder: |
+        - 画面に〇〇を追加
+        - APIエンドポイント POST /api/xxx
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 受け入れ基準（Done条件）
+      description: 完了と判断する基準
+      placeholder: |
+        - [ ] 〇〇ができること
+        - [ ] テストが通ること
+    validations:
+      required: true
+  - type: textarea
+    id: tech-notes
+    attributes:
+      label: 技術メモ（How のヒント）
+      description: 実装のヒントや参考リンク
+      placeholder: src/xxx.ts を修正する想定
+    validations:
+      required: false
